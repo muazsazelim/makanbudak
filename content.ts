@@ -36,7 +36,7 @@ export const work = {
   title: "See for yourself",
   cta: "Want yours here?",
   projects: [
-    { name: "Incoming project", tag: "In progress", blurb: "Still in the works. You'll see it when it's ready.", href: null as string | null, image: null as string | null },
+    { name: "Personal portfolio", tag: "Live", blurb: "Muaz's own site, built like a 2000s homepage. Profile, experience, education and contact.", href: "https://namasayamuaz.pages.dev" as string | null, image: "/work/portfolio.png" as string | null },
     { name: "Incoming project", tag: "In progress", blurb: "Still in the works. You'll see it when it's ready.", href: null as string | null, image: null as string | null },
     { name: "Incoming project", tag: "In progress", blurb: "Still in the works. You'll see it when it's ready.", href: null as string | null, image: null as string | null },
   ],
