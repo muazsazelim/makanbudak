@@ -30,8 +30,8 @@ export function ContactForm({ email }: { email: string }) {
         <input name="email" type="email" placeholder="you@company.com" autoComplete="email" required />
       </label>
       <label>
-        What are we cooking?
-        <textarea name="message" rows={4} placeholder="An app that..." required />
+        What do you want built?
+        <textarea name="message" rows={4} placeholder="I want an app that..." required />
       </label>
       <button type="submit" className="btn btn--primary">Send it</button>
       {sent && (

@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { about, hero, marquee, site, team, work, contact } from "@/content";
-import { ArrowRight, ServiceIcon, SocialIcon, Sparkle, Squiggle } from "./Doodles";
+import { ServiceIcon, SocialIcon } from "./Doodles";
 import { ContactForm } from "./ContactForm";
 
 export function SiteHeader() {
@@ -26,15 +26,12 @@ export function Hero() {
         <p className="scribble hero__kicker">{hero.kicker}</p>
         <h1 className="hero__title">
           {hero.titleStart}{" "}
-          <span className="underlined">
-            {hero.titleUnderlined}
-            <Squiggle />
-          </span>
+          <span className="underlined">{hero.titleUnderlined}</span>
         </h1>
         <p className="hero__sub">{hero.sub}</p>
         <div className="hero__ctas">
           <a href="#work" className="btn btn--primary">
-            See our work <ArrowRight />
+            See our work &raquo;
           </a>
           <a href="#contact" className="btn">Start a project</a>
         </div>
@@ -43,28 +40,20 @@ export function Hero() {
         <div className="hero__frame">
           <Image src="/logo.svg" alt={`${site.name} hand-drawn logo`} width={840} height={810} priority unoptimized />
         </div>
-        <Sparkle className="hero__sparkle" />
       </div>
     </section>
   );
 }
 
 export function Marquee() {
-  // Two copies of the list so the loop has no gap.
-  const items = [...marquee, ...marquee];
   return (
-    <div className="marquee-wrap" aria-hidden="true">
-      <div className="marquee">
-        <div className="marquee__track">
-          {[0, 1].map((copy) => (
-            <div key={copy}>
-              {items.map((item, i) => (
-                <span key={i}>{item} &nbsp;✶</span>
-              ))}
-            </div>
-          ))}
-        </div>
-      </div>
+    <div className="marquee-wrap">
+      <ul className="container marquee">
+        <li className="marquee__label">Our services:</li>
+        {marquee.map((item) => (
+          <li key={item}>{item}</li>
+        ))}
+      </ul>
     </div>
   );
 }
@@ -109,7 +98,7 @@ export function Work() {
               {p.image ? (
                 <Image src={p.image} alt={`${p.name} screenshot`} width={800} height={480} />
               ) : (
-                <span className="scribble project__placeholder">still cooking...</span>
+                <span className="scribble project__placeholder">Not yet.</span>
               )}
             </div>
             <div className="project__body">
