@@ -2,7 +2,7 @@ import { About, Contact, Hero, Marquee, SiteFooter, SiteHeader, Team, Work } fro
 
 export default function Home() {
   return (
-    <>
+    <div className="page">
       <SiteHeader />
       <main>
         <Hero />
@@ -13,6 +13,6 @@ export default function Home() {
         <Contact />
       </main>
       <SiteFooter />
-    </>
+    </div>
   );
 }

@@ -2,7 +2,7 @@
 
 export const site = {
   name: "Makan Budak Studios",
-  description: "A small software studio that designs and builds web and mobile apps.",
+  description: "A small studio that builds whatever you want: apps, websites, software, and anything else.",
   email: "hello@example.com", // [hello@yourdomain.com]
   socials: [
     { label: "Instagram", href: "#" },
@@ -12,33 +12,33 @@ export const site = {
 };
 
 export const hero = {
-  kicker: "wassup, we're makan budak studios",
-  titleStart: "We cook up apps that feel",
-  titleUnderlined: "hand-made.",
-  sub: "We're a small software studio. We design and build web and mobile apps.",
+  kicker: "Makan Budak Studios",
+  titleStart: "You want it.",
+  titleUnderlined: "We build it.",
+  sub: "Apps, websites, software, tools, whatever you need. We're a small studio and we don't miss.",
 };
 
-export const marquee = ["WEB APPS", "MOBILE APPS", "PRODUCT DESIGN", "PROTOTYPES", "BACKENDS"];
+export const marquee = ["WEB APPS", "MOBILE APPS", "PRODUCT DESIGN", "PROTOTYPES", "BACKENDS", "AND EVERYTHING ELSE"];
 
 export const about = {
-  kicker: "about",
-  title: "A small team that builds apps",
-  body: "There are several of us, based in Selangor, Malaysia. We design and build apps for startups and small businesses, from the first sketch to the version in the app store.",
+  kicker: "About",
+  title: "Small team. We build everything.",
+  body: "We're based in Selangor, Malaysia. Startups and small businesses come to us with an idea, and we build it, whatever it is, from the first sketch to the finished thing. You don't need to babysit us.",
   services: [
-    { icon: "web", title: "Web apps", body: "Websites, and the dashboards behind them." },
-    { icon: "mobile", title: "Mobile apps", body: "iOS and Android apps that people open more than once." },
-    { icon: "design", title: "Product design", body: "From a napkin sketch to a clickable prototype you can test." },
+    { icon: "web", title: "Web apps", body: "Websites, and the dashboards behind them. Done right." },
+    { icon: "mobile", title: "Mobile apps", body: "iOS and Android apps people actually keep on their phones." },
+    { icon: "design", title: "Product design", body: "Give us a rough sketch. You get a prototype you can click." },
   ] as const,
 };
 
 export const work = {
-  kicker: "our work",
-  title: "Fresh from the kitchen",
+  kicker: "Work",
+  title: "See for yourself",
   cta: "Want yours here?",
   projects: [
-    { name: "Incoming project", tag: "In progress", blurb: "We're still building this one.", href: null as string | null, image: null as string | null },
-    { name: "Incoming project", tag: "In progress", blurb: "We're still building this one.", href: null as string | null, image: null as string | null },
-    { name: "Incoming project", tag: "In progress", blurb: "We're still building this one.", href: null as string | null, image: null as string | null },
+    { name: "Incoming project", tag: "In progress", blurb: "Still in the works. You'll see it when it's ready.", href: null as string | null, image: null as string | null },
+    { name: "Incoming project", tag: "In progress", blurb: "Still in the works. You'll see it when it's ready.", href: null as string | null, image: null as string | null },
+    { name: "Incoming project", tag: "In progress", blurb: "Still in the works. You'll see it when it's ready.", href: null as string | null, image: null as string | null },
   ],
 };
 
@@ -46,15 +46,15 @@ type Social = { kind: "threads" | "linkedin"; label: string; href: string };
 type Member = { name: string; role: string | null; photo: string | null; socials: Social[]; cta?: { label: string; href: string } };
 
 export const team: { kicker: string; title: string; members: Member[] } = {
-  kicker: "the team",
-  title: "The people you'll work with",
+  kicker: "Team",
+  title: "The ones who build it",
   members: [
     {
       name: "Muaz Sazelim",
       role: "Founder",
       photo: "/team/muaz.png",
       socials: [
-        { kind: "threads", label: "@namasayamuaz", href: "https://www.threads.com/@namasayamuaz" },
+        { kind: "threads", label: "namasayamuaz", href: "https://www.threads.com/@namasayamuaz" },
         { kind: "linkedin", label: "muazsazelim", href: "https://www.linkedin.com/in/muazsazelim" },
       ],
     },
@@ -65,8 +65,8 @@ export const team: { kicker: string; title: string; members: Member[] } = {
 };
 
 export const contact = {
-  kicker: "say hello",
+  kicker: "Contact",
   titleLine1: "Got an idea?",
-  titleLine2: "Let's talk.",
-  body: "Tell us what you're building. Half-baked ideas are fine. We reply within several working days.",
+  titleLine2: "We'll build it.",
+  body: "Tell us what you want built. A rough idea is enough. We reply within a few working days. Don't chase us.",
 };
