@@ -1,4 +1,4 @@
-import { About, Contact, Hero, Marquee, SiteFooter, SiteHeader, Team, Work } from "@/components/Sections";
+import { About, Contact, Hero, SiteFooter, SiteHeader, Team, Work } from "@/components/Sections";
 
 export default function Home() {
   return (
@@ -6,7 +6,6 @@ export default function Home() {
       <SiteHeader />
       <main>
         <Hero />
-        <Marquee />
         <About />
         <Work />
         <Team />

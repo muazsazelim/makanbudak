@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { about, hero, marquee, site, team, work, contact } from "@/content";
+import { about, hero, site, team, work, contact } from "@/content";
 import { ServiceIcon, SocialIcon } from "./Doodles";
 import { ContactForm } from "./ContactForm";
 
@@ -42,19 +42,6 @@ export function Hero() {
         </div>
       </div>
     </section>
-  );
-}
-
-export function Marquee() {
-  return (
-    <div className="marquee-wrap">
-      <ul className="container marquee">
-        <li className="marquee__label">Our services:</li>
-        {marquee.map((item) => (
-          <li key={item}>{item}</li>
-        ))}
-      </ul>
-    </div>
   );
 }
 

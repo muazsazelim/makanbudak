@@ -18,8 +18,6 @@ export const hero = {
   sub: "Apps, websites, software, tools, whatever you need. We're a small studio and we don't miss.",
 };
 
-export const marquee = ["WEB APPS", "MOBILE APPS", "PRODUCT DESIGN", "PROTOTYPES", "BACKENDS", "AND EVERYTHING ELSE"];
-
 export const about = {
   kicker: "About",
   title: "Small team. We build everything.",
@@ -28,6 +26,9 @@ export const about = {
     { icon: "web", title: "Web apps", body: "Websites, and the dashboards behind them. Done right." },
     { icon: "mobile", title: "Mobile apps", body: "iOS and Android apps people actually keep on their phones." },
     { icon: "design", title: "Product design", body: "Give us a rough sketch. You get a prototype you can click." },
+    { icon: "prototype", title: "Prototypes", body: "Test the idea before you spend real money on it." },
+    { icon: "backend", title: "Backends", body: "APIs, databases and the servers behind your app." },
+    { icon: "more", title: "And everything else", body: "If it's not listed here, ask. We probably build it." },
   ] as const,
 };
 

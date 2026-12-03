@@ -39,7 +39,7 @@ const iconProps = {
   strokeLinejoin: "round",
 } as const;
 
-export function ServiceIcon({ name }: { name: "web" | "mobile" | "design" }) {
+export function ServiceIcon({ name }: { name: "web" | "mobile" | "design" | "prototype" | "backend" | "more" }) {
   if (name === "web") {
     return (
       <svg {...iconProps}>
@@ -58,6 +58,34 @@ export function ServiceIcon({ name }: { name: "web" | "mobile" | "design" }) {
         <path d="M16 4 C 26 3, 34 5, 41 4 C 42 20, 41 36, 42 52 C 32 53, 24 51, 15 52 C 14 36, 16 20, 16 4 Z" />
         <path d="M24 9 L 33 9" />
         <circle cx="28.5" cy="45" r="2" />
+      </svg>
+    );
+  }
+  if (name === "prototype") {
+    return (
+      <svg {...iconProps}>
+        <path d="M6 8 L 30 8 L 30 30 L 6 30 Z" strokeDasharray="4 4" />
+        <path d="M24 22 L 50 22 L 50 48 L 24 48 Z" />
+        <path d="M32 35 L 38 41 L 46 29" />
+      </svg>
+    );
+  }
+  if (name === "backend") {
+    return (
+      <svg {...iconProps}>
+        <path d="M8 8 L 48 8 L 48 22 L 8 22 Z" />
+        <path d="M8 26 L 48 26 L 48 40 L 8 40 Z" />
+        <circle cx="15" cy="15" r="1.5" />
+        <circle cx="15" cy="33" r="1.5" />
+        <path d="M28 40 L 28 48 M 18 48 L 38 48" />
+      </svg>
+    );
+  }
+  if (name === "more") {
+    return (
+      <svg {...iconProps}>
+        <path d="M28 8 L 28 48 M 8 28 L 48 28" />
+        <circle cx="28" cy="28" r="22" />
       </svg>
     );
   }
