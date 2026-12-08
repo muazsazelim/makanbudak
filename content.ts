@@ -1,39 +1,38 @@
-// All site copy lives here. Replace the [BRACKETED] placeholders with real details.
+// All site copy and contact details live here.
+
+const whatsappNumber = "601123239058"; // country code + number, digits only
 
 export const site = {
   name: "Makan Budak Studios",
   description: "A small studio that builds whatever you want: apps, websites, software, and anything else.",
-  email: "hello@example.com", // [hello@yourdomain.com]
-  socials: [
-    { label: "Instagram", href: "#" },
-    { label: "LinkedIn", href: "#" },
-    { label: "GitHub", href: "#" },
-  ],
+  email: "muazsazelim@gmail.com",
+  whatsapp: `https://wa.me/${whatsappNumber}?text=${encodeURIComponent("Hi Makan Budak Studios, I want to build something.")}`,
 };
 
+export const nav = [
+  { label: "Work", href: "#work" },
+  { label: "About", href: "#about" },
+  { label: "Team", href: "#team" },
+  { label: "FAQ", href: "#faq" },
+];
+
 export const hero = {
-  kicker: "Makan Budak Studios",
   titleStart: "You want it.",
   titleUnderlined: "We build it.",
   sub: "Apps, websites, software, tools, whatever you need. We're a small studio and we don't miss.",
 };
 
 export const about = {
-  kicker: "About",
   title: "Small team. We build everything.",
   body: "We're based in Selangor, Malaysia. Startups and small businesses come to us with an idea, and we build it, whatever it is, from the first sketch to the finished thing. You don't need to babysit us.",
   services: [
     { icon: "web", title: "Web apps", body: "Websites, and the dashboards behind them. Done right." },
     { icon: "mobile", title: "Mobile apps", body: "iOS and Android apps people actually keep on their phones." },
     { icon: "design", title: "Product design", body: "Give us a rough sketch. You get a prototype you can click." },
-    { icon: "prototype", title: "Prototypes", body: "Test the idea before you spend real money on it." },
-    { icon: "backend", title: "Backends", body: "APIs, databases and the servers behind your app." },
-    { icon: "more", title: "And everything else", body: "If it's not listed here, ask. We probably build it." },
   ] as const,
 };
 
 export const work = {
-  kicker: "Work",
   title: "See for yourself",
   cta: "Want yours here?",
   projects: [
@@ -43,11 +42,20 @@ export const work = {
   ],
 };
 
+export const howWeWork = {
+  title: "From your idea to the real thing",
+  steps: [
+    { title: "Tell us the idea", body: "Message us on WhatsApp or email. We reply within a few working days." },
+    { title: "Agree on the plan", body: "We work out what to build first, what it costs and how long it takes." },
+    { title: "Try it early", body: "You click through a prototype or preview and tell us what to change." },
+    { title: "Launch", body: "We finish it, test it and put it live." },
+  ],
+};
+
 type Social = { kind: "threads" | "linkedin"; label: string; href: string };
 type Member = { name: string; role: string | null; photo: string | null; socials: Social[]; cta?: { label: string; href: string } };
 
-export const team: { kicker: string; title: string; members: Member[] } = {
-  kicker: "Team",
+export const team: { title: string; members: Member[] } = {
   title: "The ones who build it",
   members: [
     {
@@ -65,8 +73,18 @@ export const team: { kicker: string; title: string; members: Member[] } = {
   ],
 };
 
+export const faq = {
+  title: "Before you ask",
+  items: [
+    { q: "I only have a rough idea. Is that enough?", a: "Yes. A sketch or an example of something you like helps, but it isn't required." },
+    { q: "What can you build?", a: "Web apps and websites, mobile apps, and product design." },
+    { q: "How much does it cost?", a: "It depends on what you want built. Send us the idea and we'll talk about scope and price." },
+    { q: "How soon will you reply?", a: "Within a few working days." },
+    { q: "Where are you based?", a: "Selangor, Malaysia." },
+  ],
+};
+
 export const contact = {
-  kicker: "Contact",
   titleLine1: "Got an idea?",
   titleLine2: "We'll build it.",
   body: "Tell us what you want built. A rough idea is enough. We reply within a few working days. Don't chase us.",
