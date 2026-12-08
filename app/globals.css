@@ -125,8 +125,6 @@ img, svg { display: block; max-width: 100%; }
 .contact__info { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
 .contact__info p { color: #c9c9c9; }
 .contact__buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
-.copy { min-height: 50px; padding: 0 26px; border: 2px solid var(--paper); border-radius: 999px; background: transparent; color: var(--paper); font: inherit; font-weight: 600; cursor: pointer; }
-.copy:hover { background: var(--paper); color: var(--ink); }
 .contact-form { display: flex; flex-direction: column; gap: 14px; padding: 28px; border-radius: 18px; background: var(--paper); color: var(--ink); }
 .contact-form :focus-visible { outline-color: var(--ink); }
 .contact-form label { display: flex; flex-direction: column; gap: 6px; font-size: 0.9rem; font-weight: 600; }

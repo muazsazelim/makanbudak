@@ -2,7 +2,6 @@ import Image from "next/image";
 import { about, contact, faq, hero, howWeWork, site, team, work } from "@/content";
 import { ServiceIcon, SocialIcon, Squiggle } from "./Doodles";
 import { ContactForm } from "./ContactForm";
-import { CopyButton } from "./CopyButton";
 
 const external = { target: "_blank", rel: "noopener noreferrer" } as const;
 
@@ -176,7 +175,6 @@ export function Contact() {
           <p>{contact.body}</p>
           <div className="contact__buttons">
             <a href={site.whatsapp} className="btn btn--invert" {...external}>WhatsApp us</a>
-            <CopyButton text={site.email} />
           </div>
         </div>
         <ContactForm email={site.email} />
