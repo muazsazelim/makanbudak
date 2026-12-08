@@ -153,6 +153,8 @@ img, svg { display: block; max-width: 100%; }
   .site-header nav a:not(.btn) { padding-block: 14px; border-bottom: 1px solid var(--line); }
   .site-header nav .btn { min-height: 50px; margin-block: 16px 4px; }
   .hero__ctas .btn { flex: 1 1 100%; }
+  .hero { gap: 28px; padding-block: 32px 56px; }
+  .hero__logo { order: -1; max-width: 200px; }
   .soon, .steps, .members { grid-template-columns: minmax(0, 1fr); }
   .feature__text { padding: 24px; }
   .contact { padding-inline: 10px; }
