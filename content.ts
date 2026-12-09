@@ -68,7 +68,7 @@ export const team: { title: string; members: Member[] } = {
       ],
     },
     { name: "Claude", role: "Developer", photo: "/team/claude.png", socials: [] },
-    { name: "Could be you", role: null, photo: null, socials: [], cta: { label: "Get in touch", href: "#contact" } },
+    { name: "Codex", role: "Intern", photo: "/team/codex.png", socials: [] },
     { name: "Could be you", role: null, photo: null, socials: [], cta: { label: "Get in touch", href: "#contact" } },
   ],
 };
